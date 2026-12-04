@@ -1,0 +1,119 @@
+[
+  {
+    "id": "angular-bases",
+    "titre": "Les bases d'Angular",
+    "categorie": "Informatique",
+    "difficulte": "moyen",
+    "secondesParQuestion": 20,
+    "questions": [
+      {
+        "id": 1,
+        "enonce": "Quel décorateur définit un composant Angular ?",
+        "choix": ["@Component", "@Injectable", "@NgModule", "@Directive"],
+        "indexBonneReponse": 0
+      },
+      {
+        "id": 2,
+        "enonce": "Quelle fonction crée une valeur dérivée à partir d'autres signaux ?",
+        "choix": ["signal()", "computed()", "effect()", "input()"],
+        "indexBonneReponse": 1
+      },
+      {
+        "id": 3,
+        "enonce": "Quelle syntaxe de contrôle de flux remplace *ngFor depuis Angular 17 ?",
+        "choix": ["@each", "@loop", "@for", "@repeat"],
+        "indexBonneReponse": 2
+      },
+      {
+        "id": 4,
+        "enonce": "Quel service Angular permet d'effectuer des requêtes HTTP ?",
+        "choix": ["FetchService", "AjaxClient", "RequestService", "HttpClient"],
+        "indexBonneReponse": 3
+      },
+      {
+        "id": 5,
+        "enonce": "Quelle classe gère une liste dynamique de contrôles dans un formulaire réactif ?",
+        "choix": ["FormGroup", "FormArray", "NgModel", "Validators"],
+        "indexBonneReponse": 1
+      }
+    ]
+  },
+  {
+    "id": "culture-generale",
+    "titre": "Culture générale",
+    "categorie": "Culture",
+    "difficulte": "facile",
+    "secondesParQuestion": 15,
+    "questions": [
+      {
+        "id": 1,
+        "enonce": "Quelle est la capitale du Maroc ?",
+        "choix": ["Casablanca", "Marrakech", "Rabat", "Tanger"],
+        "indexBonneReponse": 2
+      },
+      {
+        "id": 2,
+        "enonce": "Combien de continents compte-t-on habituellement ?",
+        "choix": ["5", "7", "6", "8"],
+        "indexBonneReponse": 1
+      },
+      {
+        "id": 3,
+        "enonce": "Quel est le plus grand océan du monde ?",
+        "choix": ["Atlantique", "Indien", "Arctique", "Pacifique"],
+        "indexBonneReponse": 3
+      },
+      {
+        "id": 4,
+        "enonce": "Quelle planète est surnommée la planète rouge ?",
+        "choix": ["Mars", "Vénus", "Jupiter", "Mercure"],
+        "indexBonneReponse": 0
+      },
+      {
+        "id": 5,
+        "enonce": "Quel est le plus long fleuve d'Afrique ?",
+        "choix": ["Congo", "Niger", "Nil", "Zambèze"],
+        "indexBonneReponse": 2
+      }
+    ]
+  },
+  {
+    "id": "javascript-web",
+    "titre": "JavaScript et le Web",
+    "categorie": "Informatique",
+    "difficulte": "difficile",
+    "secondesParQuestion": 25,
+    "questions": [
+      {
+        "id": 1,
+        "enonce": "Quel est le résultat de typeof null en JavaScript ?",
+        "choix": ["null", "object", "undefined", "number"],
+        "indexBonneReponse": 1
+      },
+      {
+        "id": 2,
+        "enonce": "Quelle méthode de tableau retourne un nouveau tableau filtré ?",
+        "choix": ["map()", "filter()", "reduce()", "forEach()"],
+        "indexBonneReponse": 1
+      },
+      {
+        "id": 3,
+        "enonce": "Que renvoie l'expression 0.1 + 0.2 === 0.3 ?",
+        "choix": ["true", "NaN", "false", "undefined"],
+        "indexBonneReponse": 2
+      },
+      {
+        "id": 4,
+        "enonce": "Quel mot-clé déclare une variable à portée de bloc non réaffectable ?",
+        "choix": ["var", "let", "static", "const"],
+        "indexBonneReponse": 3
+      },
+      {
+        "id": 5,
+        "enonce": "Quel code de statut HTTP signifie que la ressource est introuvable ?",
+        "choix": ["200", "404", "500", "301"],
+        "indexBonneReponse": 1
+      }
+    ]
+  }
+]
