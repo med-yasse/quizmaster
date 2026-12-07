@@ -1,0 +1,14 @@
+<div class="selecteur" role="group" [attr.aria-label]="i18n.t('langue.titre')">
+  @for (code of i18n.langues; track code) {
+    <button
+      type="button"
+      class="langue"
+      [class.actif]="i18n.langue() === code"
+      [attr.aria-pressed]="i18n.langue() === code"
+      [title]="etiquettes[code]"
+      (click)="choisir(code)"
+    >
+      {{ code }}
+    </button>
+  }
+</div>

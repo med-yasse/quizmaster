@@ -1,28 +1,26 @@
 <section class="conteneur">
   
   <div class="hero">
-    <h1>Testez vos connaissances avec QuizMaster</h1>
-    <p class="sous-titre">
-      Créez vos propres quiz, jouez contre la montre et comparez vos scores avec le classement local.
-    </p>
+    <h1>{{ i18n.t('accueil.titre') }}</h1>
+    <p class="sous-titre">{{ i18n.t('accueil.sous_titre') }}</p>
     <div class="actions">
-      <a class="btn btn-primaire" routerLink="/catalogue">Voir le catalogue</a>
-      <a class="btn btn-secondaire" routerLink="/creer">Créer un quiz</a>
+      <a class="btn btn-primaire" routerLink="/catalogue">{{ i18n.t('accueil.voir_catalogue') }}</a>
+      <a class="btn btn-secondaire" routerLink="/creer">{{ i18n.t('accueil.creer_quiz') }}</a>
     </div>
   </div>
-
+  
   <div class="grille fonctions">
     <article class="carte">
-      <h3>Création simple</h3>
-      <p>Ajoutez vos questions et vos choix dans un seul formulaire.</p>
+      <h3>{{ i18n.t('accueil.f1_titre') }}</h3>
+      <p>{{ i18n.t('accueil.f1_texte') }}</p>
     </article>
     <article class="carte">
-      <h3>Contre la montre</h3>
-      <p>Un chronomètre par question et une correction immédiate.</p>
+      <h3>{{ i18n.t('accueil.f2_titre') }}</h3>
+      <p>{{ i18n.t('accueil.f2_texte') }}</p>
     </article>
     <article class="carte">
-      <h3>Classement local</h3>
-      <p>Saisissez votre pseudo et visez le top 5 de chaque quiz.</p>
+      <h3>{{ i18n.t('accueil.f3_titre') }}</h3>
+      <p>{{ i18n.t('accueil.f3_texte') }}</p>
     </article>
   </div>
 
