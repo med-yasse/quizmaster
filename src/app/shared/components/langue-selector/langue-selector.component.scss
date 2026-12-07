@@ -1,0 +1,22 @@
+.selecteur {
+  display: inline-flex;
+  border: 1px solid var(--bord);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.langue {
+  border: 0;
+  background: transparent;
+  color: var(--texte);
+  padding: 0.4rem 0.7rem;
+  font: inherit;
+  font-weight: 600;
+  text-transform: uppercase;
+  cursor: pointer;
+
+  &.actif {
+    background: var(--primaire);
+    color: #fff;
+  }
+}

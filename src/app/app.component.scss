@@ -1,3 +1,97 @@
-p {
-  color: var(--texte-doux);
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem;
+  background: var(--surface);
+  border-bottom: 1px solid var(--bord);
+}
+
+.logo {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--primaire);
+  text-decoration: none;
+}
+
+.burger {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 0.5rem;
+  background: transparent;
+  border: 1px solid var(--bord);
+  border-radius: 8px;
+  cursor: pointer;
+
+  span {
+    width: 22px;
+    height: 2px;
+    background: var(--texte);
+  }
+}
+
+.liens {
+  display: none;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.5rem;
+  width: 100%;
+
+  &.ouvert {
+    display: flex;
+  }
+
+  a {
+    padding: 0.5rem 0.75rem;
+    border-radius: 8px;
+    color: var(--texte);
+    text-decoration: none;
+    font-weight: 600;
+
+    &.actif {
+      background: var(--primaire-clair);
+      color: var(--primaire);
+    }
+  }
+}
+
+.outils {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.theme {
+  padding: 0.4rem 0.75rem;
+  background: transparent;
+  color: var(--texte);
+  border: 1px solid var(--bord);
+  border-radius: 8px;
+  font: inherit;
+  cursor: pointer;
+}
+
+@media (min-width: 860px) {
+  .burger {
+    display: none;
+  }
+
+  .liens {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: auto;
+    gap: 0.25rem;
+  }
+
+  .outils {
+    margin-inline-start: 1rem;
+  }
 }

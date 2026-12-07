@@ -1,3 +1,34 @@
-<main class="conteneur">
+<header class="navbar">
+  <a class="logo" routerLink="/" (click)="fermerMenu()">QuizMaster</a>
+
+  <button
+    type="button"
+    class="burger"
+    [attr.aria-expanded]="menuOuvert()"
+    [attr.aria-label]="i18n.t('nav.menu')"
+    (click)="basculerMenu()"
+  >
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <nav class="liens" [class.ouvert]="menuOuvert()">
+    <a routerLink="/" routerLinkActive="actif" [routerLinkActiveOptions]="{ exact: true }" (click)="fermerMenu()">
+      {{ i18n.t('nav.accueil') }}
+    </a>
+    <a routerLink="/catalogue" routerLinkActive="actif" (click)="fermerMenu()">{{ i18n.t('nav.catalogue') }}</a>
+    <a routerLink="/creer" routerLinkActive="actif" (click)="fermerMenu()">{{ i18n.t('nav.creer') }}</a>
+    <a routerLink="/historique" routerLinkActive="actif" (click)="fermerMenu()">{{ i18n.t('nav.historique') }}</a>
+    <div class="outils">
+      <app-langue-selector />
+      <button type="button" class="theme" (click)="theme.basculer()">
+        {{ theme.sombre() ? i18n.t('theme.clair') : i18n.t('theme.sombre') }}
+      </button>
+    </div>
+  </nav>
+</header>
+
+<main>
   <router-outlet />
 </main>
